@@ -1,4 +1,5 @@
 import os
+import telebot
 from telebot import types, apihelper
 
 bot = telebot.TeleBot(os.environ.get("TELEGRAM_TOKEN"))
