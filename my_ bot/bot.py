@@ -1,7 +1,7 @@
-import telebot
+import os
 from telebot import types, apihelper
 
-bot = telebot.TeleBot("9118151156:AAHuRBNNke1LwqHVKASOCQKCpm55A72htFI")
+bot = telebot.TeleBot(os.environ.get("TELEGRAM_TOKEN"))
 
 # Пересоздавать сессию после 5 минут бездействия (лечит ConnectionResetError)
 apihelper.SESSION_TIME_TO_LIVE = 5 * 60
