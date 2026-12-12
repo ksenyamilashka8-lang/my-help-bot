@@ -323,8 +323,4 @@ def handle_all(message):
     bot.reply_to(message, "Выбери вариант на клавиатуре 👇", reply_markup=get_main_keyboard())
 
 print("Бот запущен...")
-import staypresent
-import os
-import staypresent
-port = int(os.environ.get("PORT", 8080))
-staypresent.run("bot.py", port=port)
+bot.infinity_polling()
