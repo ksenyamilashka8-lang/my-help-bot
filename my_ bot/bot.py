@@ -324,4 +324,7 @@ def handle_all(message):
 
 print("Бот запущен...")
 import staypresent
-staypresent.run("bot.py")
+import os
+import staypresent
+port = int(os.environ.get("PORT", 8080))
+staypresent.run("bot.py", port=port)
